@@ -1,7 +1,5 @@
 
+# Links
 
-# FortuneArrangement
-
-1. github: https://github.com/NDark/FortuneArrangement
-1. bitbucket: https://bitbucket.org/NDarkTeng/fortunearrangement/
-
+1. github project: https://github.com/NDark/FortuneArrangement
+1. bitbucket project: https://bitbucket.org/NDarkTeng/fortunearrangement/
